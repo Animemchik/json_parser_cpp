@@ -1,11 +1,11 @@
-# JSON Parser in C
+# JSON in C++
 
-A small C11 project scaffold for a JSON parser. The parser implementation is
-not yet included.
+A small C++17 project scaffold for a JSON parser. The value model uses
+`std::variant`, `std::vector`, `std::string`, and `std::unordered_map`.
 
 ## Build
 
-Requires CMake 3.16 or later and a C compiler such as GCC, Clang, or MinGW.
+Requires CMake 3.16 or later and a C++17 compiler such as GCC, Clang, or MinGW.
 
 ```powershell
 cmake -S . -B build
